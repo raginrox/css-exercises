@@ -1,1 +1,12 @@
 /* Add CSS Styling */
+.bg1, .bg2 {
+  font-family: "Helvetica", "Times New Roman", sans-serif;
+  font-size: 28px;
+}
+.bg1 {
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+}
+.bg2 {
+  background-color: rgb(206, 248, 17);
+}
